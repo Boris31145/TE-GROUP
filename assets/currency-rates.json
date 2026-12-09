@@ -3,7 +3,7 @@
   "provider": "Банк России",
   "source_url": "https://www.cbr.ru/development/sxml/",
   "rate_date": "2026-12-10",
-  "fetched_at": "2026-12-10T00:20:24.356510+03:00",
+  "fetched_at": "2026-12-10T01:20:02.302494+03:00",
   "base": "RUB",
   "rates": {
     "AUD": 54.5875,
