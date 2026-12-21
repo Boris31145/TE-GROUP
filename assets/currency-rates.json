@@ -2,17 +2,17 @@
   "version": 1,
   "provider": "Банк России",
   "source_url": "https://www.cbr.ru/development/sxml/",
-  "rate_date": "2026-12-19",
-  "fetched_at": "2026-12-21T23:18:51.932405+03:00",
+  "rate_date": "2026-12-22",
+  "fetched_at": "2026-12-22T00:18:26.493315+03:00",
   "base": "RUB",
   "rates": {
-    "AUD": 53.9561,
-    "USD": 83.4458,
-    "EUR": 89.3788,
-    "KGS": 0.954219,
-    "CNY": 12.3702,
-    "KRW": 0.0618163,
-    "JPY": 0.517333
+    "AUD": 53.8711,
+    "USD": 83.2114,
+    "EUR": 89.0695,
+    "KGS": 0.951536,
+    "CNY": 12.3718,
+    "KRW": 0.0620564,
+    "JPY": 0.514667
   },
   "frequency": "official_reference_daily"
 }
